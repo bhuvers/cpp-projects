@@ -4,7 +4,7 @@
 int main () {
 
 
-std::string name {"Alex"};
+std::string name {"Bhuvi"};
 std::cout << "My name is " << name << std::endl;
 
 std::cout << "Enter your favorite color: ";
